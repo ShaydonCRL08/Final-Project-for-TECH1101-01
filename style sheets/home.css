@@ -1,0 +1,251 @@
+/* Basic page style and background */
+body {
+  margin: 0;
+  font-family: "Courier New", monospace;
+  line-height: 1.6;
+  color: #f5fff9;
+  background-color: #0e1915;
+  background-image:
+    linear-gradient(rgba(7, 24, 17, 0.84), rgba(7, 24, 17, 0.88)),
+    url("../images/made-a-chapter-4-themed-desktop-wallpaper-2-variants-v0-v37cc2hlr7bg1.png");
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+}
+
+a {
+  color: #f2b5c8;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #f8d6e0;
+  text-decoration: underline;
+}
+
+/* Header and navigation links */
+.site-header {
+  padding: 12px 5%;
+  background: #10251c;
+  border-bottom: 2px solid #e7a8be;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand {
+  color: #c8f0d8;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.nav-link {
+  padding: 7px 10px;
+  color: #f5fff9;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  background: #294c3a;
+  color: #f2b5c8;
+}
+
+.menu-toggle {
+  display: none;
+  color: #f2b5c8;
+  background: #173326;
+  border: 1px solid #c8f0d8;
+  padding: 7px 10px;
+}
+
+/* Main heading area */
+.hero {
+  max-width: 1000px;
+  margin: auto;
+  padding: 40px 5%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  align-items: center;
+}
+
+.eyebrow,
+.card-kicker {
+  color: #c8f0d8;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+h1 {
+  font-size: 42px;
+  line-height: 1.15;
+}
+
+.hero h1 {
+  margin: 8px 0;
+}
+
+h1 em {
+  color: #f2b5c8;
+}
+
+.lead {
+  font-size: 17px;
+  color: #e2eee6;
+}
+
+.button {
+  display: inline-block;
+  padding: 9px 13px;
+  color: #10251c;
+  background: #c8f0d8;
+  border: 2px solid #f2b5c8;
+  font-weight: bold;
+}
+
+.button:hover {
+  background: #f2b5c8;
+  color: #10251c;
+}
+
+/* Ralsei GIF in the hero */
+.hero-art {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-art img {
+  display: block;
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  border: 2px solid #f2b5c8;
+}
+
+/* Home page cards */
+.section {
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px 5% 45px;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.page-card {
+  padding: 15px;
+  background: rgba(18, 48, 35, 0.96);
+  border: 2px solid #729c80;
+  color: #f5fff9;
+}
+
+.page-card:hover {
+  background: #204733;
+  border-color: #f2b5c8;
+}
+
+.card-icon {
+  color: #f2b5c8;
+  font-size: 22px;
+}
+
+.page-card h3 {
+  margin: 5px 0;
+  color: #c8f0d8;
+}
+
+.page-card p {
+  color: #e2eee6;
+}
+
+.card-arrow {
+  color: #f2b5c8;
+  font-weight: bold;
+}
+
+/* Small note section near the bottom */
+.note-band {
+  max-width: 900px;
+  margin: 0 auto 40px;
+  padding: 18px;
+  background: rgba(18, 48, 35, 0.96);
+  border: 2px solid #f2b5c8;
+}
+
+/* Footer */
+footer {
+  padding: 15px 5%;
+  background: #10251c;
+  border-top: 2px solid #729c80;
+  color: #e2eee6;
+  font-size: 13px;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* Adjust the layout on tablets */
+@media (max-width: 800px) {
+  .card-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Adjust the layout on phones */
+@media (max-width: 600px) {
+  .site-header {
+    padding: 10px 4%;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav {
+    display: none;
+    position: absolute;
+    top: 50px;
+    left: 0;
+    right: 0;
+    padding: 10px;
+    background: #10251c;
+    border-bottom: 2px solid #f2b5c8;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .nav.open {
+    display: flex;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+  }
+
+  h1 {
+    font-size: 34px;
+  }
+
+  .card-grid {
+    grid-template-columns: 1fr;
+  }
+
+  footer {
+    display: block;
+  }
+}
