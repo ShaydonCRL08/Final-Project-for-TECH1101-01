@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>HTML Cheat Sheet Page</title>
-    <link rel="stylesheet" href="./style sheets/htmlpage.css">
+    <link rel="stylesheet" href="./style sheets/cheatsheets.css">
 </head>
 <body>
     <header class="site-header">
@@ -17,6 +17,176 @@
             <a class="nav-link" href="./jspage.html">JS</a>
             <a class="nav-link" href="./deltarune.html">My Interest</a>
         </nav>
-    </header>    
+    </header>
+    <main>
+        <section>
+            <p class="eyebrow">Coding reference · 01</p>
+            <h1>HTML Cheat Sheet</h1>
+            <p>HTML is used to organize the content on a web page. here are some useful tags to remember.</p>
+        </section>
+
+        <div class="cheat-main">
+            <nav class="quick-nav">
+                <a href="#document">Document</a>
+                <a href="#text">Text</a>
+                <a href="#links">Links and images</a>
+                <a href="#lists">Lists and tables</a>
+                <a href="#forms">Forms</a>
+                <a href="#sections">Page sections</a>
+            </nav>
+        </div>
+
+        <div class="cheat-grid">
+            <section class="cheat-card" id="document">
+                <span class="tag">Document</span>
+                <h2>1. Basic page setup</h2>
+                <pre><code>&lt;!doctype html&gt;
+                    &lt;html lang="en"&gt;
+                    &lt;head&gt;...&lt;/head&gt;
+                    &lt;body&gt;...&lt;/body&gt;
+                    &lt;/html&gt;
+                </code></pre>
+            </section>
+
+            <section class="cheat-card">
+                <span class="tag">Document</span>
+                <h2>2. Page title</h2>
+                <pre><code>
+                    &lt;title&gt;My Page&lt;/title&gt;
+                </code></pre>
+                <p>The title appears in the browser tab.</p>
+            </section>
+
+            <section class="cheat-card">
+                <span class="tag">Document</span>
+                <h2>3. Character set</h2>
+                <pre><code>
+                    &lt;meta charset="UTF-8"&gt;
+                </code></pre>
+                <p>This helps the browser display text correctly.</p>
+            </section>
+
+            <section class="cheat-card" id="text">
+                <span class="tag">Text</span>
+                <h2>4. Headings</h2>
+                <pre><code>
+                    &lt;h1&gt;Main heading&lt;/h1&gt;
+                    &lt;h2&gt;Smaller heading&lt;/h2&gt;</code></pre>
+                </section>
+
+            <section class="cheat-card">
+                <span class="tag">Text</span>
+                <h2>5. Paragraph</h2>
+                <pre><code>
+                    &lt;p&gt;This is a paragraph.&lt;/p&gt;
+                </code></pre>
+            </section>
+
+            <section class="cheat-card">
+                <span class="tag">Text</span>
+                <h2>6. Bold and italic text</h2>
+                <pre><code>
+                    &lt;strong&gt;Important text&lt;/strong&gt;
+                    &lt;em&gt;Emphasized text&lt;/em&gt;
+                </code></pre>
+            </section>
+
+            <section class="cheat-card" id="links">
+                <span class="tag">Links</span>
+                <h2>7. Link</h2>
+                 <pre><code>
+                    &lt;a href="page.html"&gt;Open page&lt;/a&gt;
+                </code></pre>
+            </section>
+
+            <section class="cheat-card">
+                <span class="tag">Images</span>
+                <h2>8. Image</h2>
+                <pre><code>
+                    &lt;img src="picture.jpg"
+                    alt="Description of picture"&gt;
+                </code></pre>
+            </section>
+
+            <section class="cheat-card">
+                <span class="tag">Images</span>
+                <h2>9. Image with a caption</h2>
+                <pre><code>
+                    &lt;figure&gt;
+                    &lt;img src="picture.jpg" alt="Description"&gt;
+                    &lt;figcaption&gt;Picture caption&lt;/figcaption&gt;
+                    &lt;/figure&gt;
+                </code></pre>
+                </section>
+
+            <section class="cheat-card" id="lists">
+                <span class="tag">Lists</span>
+                <h2>10. Unordered list</h2>
+                <pre><code>
+                    &lt;ul&gt;
+                    &lt;li&gt;First item&lt;/li&gt;
+                    &lt;li&gt;Second item&lt;/li&gt;
+                    &lt;/ul&gt;
+                </code></pre>
+            </section>
+
+            <section class="cheat-card">
+                <span class="tag">Lists</span>
+                <h2>11. Ordered list</h2>
+                <pre><code>
+                    &lt;ol&gt;
+                    &lt;li&gt;First step&lt;/li&gt;
+                    &lt;li&gt;Second step&lt;/li&gt;
+                    &lt;/ol&gt;
+                </code></pre>
+            </section>
+
+            <section class="cheat-card">
+                <span class="tag">Tables</span>
+                <h2>12. Table</h2>
+                <pre><code>
+                    &lt;table&gt;
+                    &lt;tr&gt;&lt;th&gt;Name&lt;/th&gt;&lt;th&gt;Age&lt;/th&gt;&lt;/tr&gt;
+                    &lt;tr&gt;&lt;td&gt;Alex&lt;/td&gt;&lt;td&gt;15&lt;/td&gt;&lt;/tr&gt;
+                    &lt;/table&gt;
+                </code></pre>
+            </section>
+
+            <section class="cheat-card" id="forms">
+                <span class="tag">Forms</span>
+                <h2>13. Text input</h2>
+                <pre><code>
+                    &lt;label for="name"&gt;Name&lt;/label&gt;
+                    &lt;input id="name" type="text"&gt;
+                </code></pre>
+            </section>
+
+            <section class="cheat-card">
+                <span class="tag">Forms</span>
+                <h2>14. Button</h2>
+                <pre><code>
+                    &lt;button type="button"&gt;
+                    Click me
+                    &lt;/button&gt;
+                 </code></pre>
+            </section>
+
+            <section class="cheat-card" id="sections">
+                <span class="tag">Page sections</span>
+                <h2>15. Semantic sections</h2>
+                <pre><code>
+                    &lt;header&gt;Top of page&lt;/header&gt;
+                    &lt;nav&gt;Page links&lt;/nav&gt;
+                    &lt;main&gt;Main content&lt;/main&gt;
+                    &lt;footer&gt;Bottom of page&lt;/footer&gt;
+                </code></pre>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <a class="brand" href="./index.html">My Personal Website</a>
+        <span>HTML Cheat Sheet</span>
+    </footer>    
 </body>
 </html>

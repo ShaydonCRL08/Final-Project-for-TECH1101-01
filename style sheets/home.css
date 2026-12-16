@@ -1,7 +1,7 @@
 /* Basic page style and background */
 body {
   margin: 0;
-  font-family: "Courier New", monospace;
+  font-family: Georgia, "Times New Roman", serif;
   line-height: 1.6;
   color: #f5fff9;
   background-color: #0e1915;
@@ -127,7 +127,6 @@ h1 em {
   width: 100%;
   max-width: 400px;
   height: auto;
-  border: 2px solid #f2b5c8;
 }
 
 /* Home page cards */

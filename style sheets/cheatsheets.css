@@ -1,0 +1,13 @@
+body {
+  margin: 0;
+  font-family: "Courier New", monospace;
+  line-height: 1.6;
+  color: #f5fff9;
+  background-color: #0e1915;
+  background-image:
+    linear-gradient(rgba(7, 24, 17, 0.84), rgba(7, 24, 17, 0.88)),
+    url("../images/made-a-chapter-4-themed-desktop-wallpaper-2-variants-v0-v37cc2hlr7bg1.png");
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+}
