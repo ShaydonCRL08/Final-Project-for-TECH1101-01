@@ -19,7 +19,7 @@
         </nav>
     </header>
     <main>
-        <section>
+        <section class="page-hero">
             <p class="eyebrow">Coding reference · 01</p>
             <h1>HTML Cheat Sheet</h1>
             <p>HTML is used to organize the content on a web page. here are some useful tags to remember.</p>
@@ -40,7 +40,8 @@
             <section class="cheat-card" id="document">
                 <span class="tag">Document</span>
                 <h2>1. Basic page setup</h2>
-                <pre><code>&lt;!doctype html&gt;
+                <pre><code>
+                    &lt;!doctype html&gt;
                     &lt;html lang="en"&gt;
                     &lt;head&gt;...&lt;/head&gt;
                     &lt;body&gt;...&lt;/body&gt;
@@ -71,7 +72,8 @@
                 <h2>4. Headings</h2>
                 <pre><code>
                     &lt;h1&gt;Main heading&lt;/h1&gt;
-                    &lt;h2&gt;Smaller heading&lt;/h2&gt;</code></pre>
+                    &lt;h2&gt;Smaller heading&lt;/h2&gt;
+                </code></pre>
                 </section>
 
             <section class="cheat-card">
@@ -103,8 +105,7 @@
                 <span class="tag">Images</span>
                 <h2>8. Image</h2>
                 <pre><code>
-                    &lt;img src="picture.jpg"
-                    alt="Description of picture"&gt;
+                    &lt;img src="picture.jpg" alt="Description of picture"&gt;
                 </code></pre>
             </section>
 
@@ -113,8 +114,8 @@
                 <h2>9. Image with a caption</h2>
                 <pre><code>
                     &lt;figure&gt;
-                    &lt;img src="picture.jpg" alt="Description"&gt;
-                    &lt;figcaption&gt;Picture caption&lt;/figcaption&gt;
+                        &lt;img src="picture.jpg" alt="Description"&gt;
+                        &lt;figcaption&gt;Picture caption&lt;/figcaption&gt;
                     &lt;/figure&gt;
                 </code></pre>
                 </section>
@@ -124,8 +125,8 @@
                 <h2>10. Unordered list</h2>
                 <pre><code>
                     &lt;ul&gt;
-                    &lt;li&gt;First item&lt;/li&gt;
-                    &lt;li&gt;Second item&lt;/li&gt;
+                        &lt;li&gt;First item&lt;/li&gt;
+                        &lt;li&gt;Second item&lt;/li&gt;
                     &lt;/ul&gt;
                 </code></pre>
             </section>
@@ -135,8 +136,8 @@
                 <h2>11. Ordered list</h2>
                 <pre><code>
                     &lt;ol&gt;
-                    &lt;li&gt;First step&lt;/li&gt;
-                    &lt;li&gt;Second step&lt;/li&gt;
+                        &lt;li&gt;First step&lt;/li&gt;
+                        &lt;li&gt;Second step&lt;/li&gt;
                     &lt;/ol&gt;
                 </code></pre>
             </section>
@@ -146,8 +147,8 @@
                 <h2>12. Table</h2>
                 <pre><code>
                     &lt;table&gt;
-                    &lt;tr&gt;&lt;th&gt;Name&lt;/th&gt;&lt;th&gt;Age&lt;/th&gt;&lt;/tr&gt;
-                    &lt;tr&gt;&lt;td&gt;Alex&lt;/td&gt;&lt;td&gt;15&lt;/td&gt;&lt;/tr&gt;
+                        &lt;tr&gt;&lt;th&gt;Name&lt;/th&gt;&lt;th&gt;Age&lt;/th&gt;&lt;/tr&gt;
+                        &lt;tr&gt;&lt;td&gt;Alex&lt;/td&gt;&lt;td&gt;15&lt;/td&gt;&lt;/tr&gt;
                     &lt;/table&gt;
                 </code></pre>
             </section>
@@ -165,9 +166,7 @@
                 <span class="tag">Forms</span>
                 <h2>14. Button</h2>
                 <pre><code>
-                    &lt;button type="button"&gt;
-                    Click me
-                    &lt;/button&gt;
+                    &lt;button type="button"&gt;Click me&lt;/button&gt;
                  </code></pre>
             </section>
 
@@ -182,11 +181,28 @@
                 </code></pre>
             </section>
         </div>
+    <section class="sources">
+        <h2>References</h2>
+        <p>These sources were used for the HTML examples on this page:</p>
+        <ul>
+            <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements">MDN: HTML elements reference</a> — overview of HTML tags.</li>
+            <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/html">MDN: The html element</a> — the root element and language attribute.</li>
+            <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/head">MDN: The head element</a> — page metadata.</li>
+            <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/heading_elements">MDN: Heading elements</a> — heading levels.</li>
+            <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/a">MDN: Anchor element</a> — hyperlinks and the href attribute.</li>
+            <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/img">MDN: Image element</a> — images and alt text.</li>
+            <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/ul">MDN: Unordered list</a> and <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/ol">ordered list</a> — list markup.</li>
+            <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/table">MDN: Table element</a> — table structure.</li>
+            <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/form">MDN: Form element</a> — grouping form controls.</li>
+            <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/label">MDN: Label element</a> and <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input">input element</a> — form labels and inputs.</li>
+            <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/button">MDN: Button element</a> — interactive buttons.</li>
+            <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Global_attributes">MDN: Global attributes</a> — attributes such as class and id.</li>
+        </ul>
+    </section>
     </main>
 
     <footer>
         <a class="brand" href="./index.html">My Personal Website</a>
-        <span>HTML Cheat Sheet</span>
     </footer>    
 </body>
 </html>

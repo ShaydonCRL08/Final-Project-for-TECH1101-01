@@ -7,7 +7,7 @@ body {
   background-color: #0e1915;
   background-image:
     linear-gradient(rgba(7, 24, 17, 0.84), rgba(7, 24, 17, 0.88)),
-    url("../images/made-a-chapter-4-themed-desktop-wallpaper-2-variants-v0-v37cc2hlr7bg1.png");
+    url("../images/b6be11ff3b29efdf4fe6affbbc0fca64.jpg");
   background-position: center;
   background-size: cover;
   background-attachment: fixed;
@@ -197,6 +197,44 @@ footer {
   display: flex;
   justify-content: space-between;
 }
+/* APA image references */
+.image-credits {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 24px;
+  color: #f5fff9;
+  background-color: rgba(11, 31, 23, 0.92);
+  border: 2px solid #9ed9b0;
+  border-radius: 12px;
+}
+
+.image-credits h2 {
+  margin-top: 0;
+  color: #c8f2d4;
+}
+
+.image-credits ul {
+  padding-left: 24px;
+}
+
+.image-credits li {
+  margin-bottom: 16px;
+  overflow-wrap: anywhere;
+  line-height: 1.7;
+}
+
+.image-credits a {
+  color: #ffd4e8;
+}
+
+.image-credits a:hover {
+  color: #ffffff;
+}
+
+.reference-note {
+  color: #d2e6d8;
+  font-size: 0.9rem;
+}
 
 /* Adjust the layout on tablets */
 @media (max-width: 800px) {
@@ -246,5 +284,10 @@ footer {
 
   footer {
     display: block;
+  }
+  
+  .image-credits {
+    margin: 24px 12px;
+    padding: 18px;
   }
 }
