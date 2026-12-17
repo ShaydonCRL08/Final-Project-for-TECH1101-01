@@ -18,5 +18,204 @@
             <a class="nav-link" href="./deltarune.html">My Interest</a>
         </nav>
     </header>
+    <main>
+        <section class="page-hero">
+            <p class="eyebrow">Coding reference · 02</p>
+            <h1>CSS Cheat Sheet</h1>
+            <p>CSS changes the appearance and layout of a web page. Here are some helpful properties and examples.</p>
+        </section>
+
+    <div class="cheat-main">
+        <nav class="quick-nav">
+            <a href="#selectors">Selectors</a>
+            <a href="#text">Text</a>
+            <a href="#colors">Colors</a>
+            <a href="#spacing">Spacing</a>
+            <a href="#layout">Layout</a>
+            <a href="#responsive">Responsive</a>
+        </nav>
+
+        <div class="cheat-grid">
+            <section class="cheat-card" id="selectors">
+                <span class="tag">Selectors</span>
+                <h2>1. Element selector</h2>
+                <pre><code>
+p {
+    color: white;
+}
+                </code></pre>
+                <p>This changes every paragraph.</p>
+            </section>
+
+            <section class="cheat-card">
+                <span class="tag">Selectors</span>
+                <h2>2. Class selector</h2>
+                <pre><code>
+.card {
+    padding: 10px;
+}
+                </code></pre>
+                <p>A period selects a class.</p>
+            </section>
+
+            <section class="cheat-card">
+                <span class="tag">Selectors</span>
+                <h2>3. ID selector</h2>
+                <pre><code>
+#intro {
+    text-align: center;
+}
+                </code></pre>
+                <p>A hashtag selects an ID.</p>
+            </section>
+
+            <section class="cheat-card">
+                <span class="tag">Selectors</span>
+                <h2>4. Hover effect</h2>
+                <pre><code>
+a:hover {
+    color: pink;
+}
+                </code></pre>
+            </section>
+
+            <section class="cheat-card" id="text">
+                <span class="tag">Text</span>
+                <h2>5. Font family</h2>
+                <pre><code>
+body {
+    font-family: Arial, sans-serif;
+}
+                </code></pre>
+            </section>
+
+            <section class="cheat-card">
+                <span class="tag">Text</span>
+                <h2>6. Font size</h2>
+                <pre><code>
+h1 {
+    font-size: 32px;
+}
+                </code></pre>
+            </section>
+
+            <section class="cheat-card">
+                <span class="tag">Text</span>
+                <h2>7. Text alignment</h2>
+                <pre><code>
+h1 {
+    text-align: center;
+}
+                </code></pre>
+            </section>
+
+            <section class="cheat-card" id="colors">
+                <span class="tag">Colors</span>
+                <h2>8. Text color</h2>
+                <pre><code>
+p {
+    color: #c8f0d8;
+}
+                </code></pre>
+            </section>
+
+            <section class="cheat-card">
+                <span class="tag">Colors</span>
+                <h2>9. Background color</h2>
+                <pre><code>
+body {
+    background-color: #10251c;
+}
+                </code></pre>
+            </section>
+
+            <section class="cheat-card">
+                <span class="tag">Colors</span>
+                <h2>10. Border color</h2>
+                <pre><code>
+.card {
+    border: 2px solid pink;
+}
+                </code></pre>
+            </section>
+
+            <section class="cheat-card" id="spacing">
+                <span class="tag">Spacing</span>
+                <h2>11. Padding</h2>
+                <pre><code>
+.card {
+    padding: 15px;
+}
+                </code></pre>
+                <p>Padding is space inside an element.</p>
+            </section>
+
+            <section class="cheat-card">
+                <span class="tag">Spacing</span>
+                <h2>12. Margin</h2>
+                <pre><code>
+.card {
+    margin: 10px;
+}
+                </code></pre>
+                <p>Margin is space outside an element.</p>
+            </section>
+
+            <section class="cheat-card" id="layout">
+                <span class="tag">Layout</span>
+                <h2>13. Flexbox</h2>
+                <pre><code>
+.row {
+    display: flex;
+    gap: 10px;
+}
+                </code></pre>
+            </section>
+
+            <section class="cheat-card">
+                <span class="tag">Layout</span>
+                <h2>14. Grid</h2>
+                <pre><code>
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+                </code></pre>
+            </section>
+
+            <section class="cheat-card" id="responsive">
+                <span class="tag">Responsive</span>
+                <h2>15. Mobile media query</h2>
+                <pre><code>
+@media (max-width: 600px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}
+                </code></pre>
+            </section>
+        </div>
+    </div>
+    <section class="sources">
+    <h2>References</h2>
+        <p>These sources were used for the CSS examples on this page:</p>
+        <ul>
+            <li><a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference">MDN: CSS reference</a> — CSS properties and values.</li>
+            <li><a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors">MDN: CSS selectors</a> — element, class, ID, and hover selectors.</li>
+            <li><a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Colors/Applying_color">MDN: Applying color with CSS</a> — text and background colors.</li>
+            <li><a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Box_model">MDN: CSS box model</a> — width, padding, borders, and margins.</li>
+            <li><a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Backgrounds_and_borders">MDN: Backgrounds and borders</a> — backgrounds, borders, rounded corners, and shadows.</li>
+            <li><a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Flexible_box_layout">MDN: Flexbox</a> — arranging items in rows or columns.</li>
+            <li><a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Grid_layout">MDN: CSS Grid</a> — arranging content in rows and columns.</li>
+            <li><a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Media_queries">MDN: Media queries</a> — changing styles for different screen sizes.</li>
+            <li><a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/transition">MDN: transition property</a> — animating style changes.</li>
+            <li><a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/position">MDN: position property</a> — positioning elements on a page.</li>
+        </ul>
+    </section>
+
+    <footer>
+        <a class="brand" href="./index.html">My Personal Website</a>
+    </footer> 
+</main>
 </body>
 </html>

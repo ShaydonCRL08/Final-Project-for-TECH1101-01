@@ -111,6 +111,8 @@ a:hover {
 
 /* Cheat sheet cards */
 .cheat-grid {
+  max-width: 1100px;
+  margin: 0 auto;
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 12px;
@@ -118,6 +120,7 @@ a:hover {
 
 .cheat-card {
   padding: 15px;
+  display: grid;
   background: rgba(18, 48, 35, 0.96);
   border: 2px solid #729c80;
 }

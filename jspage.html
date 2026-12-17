@@ -18,6 +18,221 @@
             <a class="nav-link" href="./deltarune.html">My Interest</a>
         </nav>
     </header>
-    
+    <main>
+    <section class="page-hero">
+        <p class="eyebrow">Coding reference · 03</p>
+        <h1>JavaScript Cheat Sheet</h1>
+        <p>JavaScript can make a web page interactive. These examples cover some common basics.</p>
+    </section>
+
+    <div class="cheat-main">
+        <nav class="quick-nav">
+            <a href="#basics">Basics</a>
+            <a href="#logic">Logic</a>
+            <a href="#functions">Functions</a>
+            <a href="#arrays">Arrays</a>
+            <a href="#page">Web page</a>
+        </nav>
+
+        <div class="cheat-grid">
+            <section class="cheat-card" id="basics">
+            <span class="tag">Basics</span>
+            <h2>1. Create a variable</h2>
+            <pre><code>
+const name = "Ralsei";
+let score = 0;
+            </code></pre>
+        </section>
+
+        <section class="cheat-card">
+            <span class="tag">Basics</span>
+            <h2>2. Show a message</h2>
+            <pre><code>
+console.log("Hello!");
+            </code></pre>
+        </section>
+
+        <section class="cheat-card">
+            <span class="tag">Basics</span>
+            <h2>3. Join text together</h2>
+            <pre><code>
+const greeting = "Hello, " + name;
+            </code></pre>
+        </section>
+
+        <section class="cheat-card" id="logic">
+            <span class="tag">Logic</span>
+            <h2>4. Compare values</h2>
+            <pre><code>
+score === 10
+score !== 0
+score > 5
+            </code></pre>
+        </section>
+
+        <section class="cheat-card">
+            <span class="tag">Logic</span>
+            <h2>5. If statement</h2>
+            <pre><code>
+if (score > 0) {
+    console.log("You have points");
+}                   
+            </code></pre>
+        </section>
+
+        <section class="cheat-card">
+            <span class="tag">Logic</span>
+            <h2>6. If and else</h2>
+            <pre><code>
+if (score > 0) {
+    console.log("You have points");
+} else {
+    console.log("No points yet");
+}
+            </code></pre>
+        </section>
+
+        <section class="cheat-card">
+            <span class="tag">Logic</span>
+            <h2>7. For loop</h2>
+            <pre><code>
+for (let i = 0; i < 3; i++) {
+    console.log(i);
+}
+            </code></pre>
+        </section>
+
+        <section class="cheat-card" id="functions">
+            <span class="tag">Functions</span>
+            <h2>8. Make a function</h2>
+            <pre><code>
+function sayHello() {
+    console.log("Hello!");
+}
+            </code></pre>
+        </section>
+
+        <section class="cheat-card">
+            <span class="tag">Functions</span>
+            <h2>9. Use a parameter</h2>
+            <pre><code>
+function greet(person) {
+    console.log("Hello, " + person);
+}
+            </code></pre>
+        </section>
+
+        <section class="cheat-card">
+            <span class="tag">Functions</span>
+            <h2>10. Return a value</h2>
+            <pre><code>
+function double(number) {
+    return number * 2;
+}
+            </code></pre>
+        </section>
+
+        <section class="cheat-card" id="arrays">
+            <span class="tag">Arrays</span>
+            <h2>11. Create an array</h2>
+            <pre><code>
+const colors = ["green", "pink", "white"];
+            </code></pre>
+        </section>
+
+        <section class="cheat-card">
+            <span class="tag">Arrays</span>
+            <h2>12. Get an item</h2>
+            <pre><code>
+console.log(colors[0]);
+            </code></pre>
+            <p>Array positions start at zero.</p>
+        </section>
+
+        <section class="cheat-card">
+            <span class="tag">Arrays</span>
+            <h2>13. Add an item</h2>
+            <pre><code>
+colors.push("purple");
+            </code></pre>
+        </section>
+
+        <section class="cheat-card">
+            <span class="tag">Objects</span>
+            <h2>14. Make an object</h2>
+            <pre><code>
+const character = {
+    name: "Ralsei",
+    color: "green"
+};
+            </code></pre>
+        </section>
+
+        <section class="cheat-card" id="page">
+            <span class="tag">Web page</span>
+            <h2>15. Find an element</h2>
+            <pre><code>
+const heading = document.querySelector("h1");
+            </code></pre>
+        </section>
+
+        <section class="cheat-card">
+            <span class="tag">Web page</span>
+            <h2>16. Change text</h2>
+            <pre><code>
+heading.textContent = "Welcome!";
+            </code></pre>
+        </section>
+
+        <section class="cheat-card">
+            <span class="tag">Web page</span>
+            <h2>17. Listen for a click</h2>
+            <pre><code>
+button.addEventListener("click", function() {
+    console.log("Button clicked");
+});         
+            </code></pre>
+        </section>
+
+        <section class="cheat-card">
+            <span class="tag">Web page</span>
+            <h2>18. Change a class</h2>
+            <pre><code>
+card.classList.add("active");
+            </code></pre>
+        </section>
+
+        <section class="cheat-card">
+            <span class="tag">Web page</span>
+            <h2>19. Show an alert</h2>
+            <pre><code>
+alert("Hello!");
+            </code></pre>
+        </section>
+        </div>
+    </div>
+    <section class="sources">
+        <h2>References</h2>
+        <p>These sources were used for the JavaScript examples on this page:</p>
+        <ul>
+            <li><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide">MDN: JavaScript Guide</a> — language overview.</li>
+            <li><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types">MDN: Grammar and types</a> — variables and data types.</li>
+            <li><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/if...else">MDN: if...else</a> — conditional statements.</li>
+            <li><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Expressions_and_operators">MDN: Expressions and operators</a> — comparisons and logical operators.</li>
+            <li><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration">MDN: Loops and iteration</a> — loops and iterating through lists.</li>
+            <li><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions">MDN: Functions</a> — parameters and return values.</li>
+            <li><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Indexed_collections">MDN: Indexed collections</a> — arrays.</li>
+            <li><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map">MDN: Array map()</a> and <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter">filter()</a> — working with array items.</li>
+            <li><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Working_with_objects">MDN: Working with objects</a> — object properties.</li>
+            <li><a href="https://developer.mozilla.org/en-US/docs/Web/API/Document/querySelector">MDN: querySelector()</a> — finding page elements.</li>
+            <li><a href="https://developer.mozilla.org/en-US/docs/Web/API/Node/textContent">MDN: textContent</a> — reading or changing text in an element.</li>
+            <li><a href="https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener">MDN: addEventListener()</a> — responding to page events.</li>
+            <li><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function">MDN: async functions</a> and <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/await">await</a> — asynchronous code.</li>
+        </ul>
+    </section>
+</main>
+    <footer>
+        <a class="brand" href="./index.html">My Personal Website</a>
+    </footer> 
 </body>
 </html>
