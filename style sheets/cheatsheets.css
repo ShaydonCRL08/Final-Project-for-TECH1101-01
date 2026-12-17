@@ -95,6 +95,13 @@ a:hover {
   padding: 20px 5% 45px;
 }
 
+#cheat-search {
+  width: min(100%, 400px);
+  padding: 10px;
+  margin: 10px 0 16px;
+}
+
+
 .quick-nav {
   display: flex;
   flex-wrap: wrap;
@@ -112,7 +119,7 @@ a:hover {
 /* Cheat sheet cards */
 .cheat-grid {
   max-width: 1100px;
-  margin: 0 auto;
+  margin: 0;
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 12px;
@@ -193,6 +200,28 @@ footer {
   border-top: 2px solid #729c80;
   color: #e2eee6;
   font-size: 13px;
+}
+
+/* Back to Top button */
+.back-to-top {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+}
+
+.back-to-top[hidden] {
+  display: none;
+}
+
+button {
+  color: #10251c;
+  background-color: #c8f0d8;
+  border: 2px solid #f2b5c8;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #f2b5c8;
 }
 
 /* Mobile layout */

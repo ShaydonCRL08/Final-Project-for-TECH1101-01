@@ -9,8 +9,7 @@
 <body>
     <header class="site-header">
         <a class="brand" href="./index.html">My Personal Website</a>
-        <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav">-</button>
-        <nav>
+        <nav class="nav" id="main-nav">
             <a class="nav-link active" href="./index.html">Home</a>
             <a class="nav-link" href="./htmlpage.html">HTML</a>
             <a class="nav-link" href="./csspage.html">CSS</a>
@@ -18,5 +17,75 @@
             <a class="nav-link" href="./deltarune.html">My Interest</a>
         </nav>
     </header>
+
+    <main>
+        <section class="page-heading">
+        <p class="eyebrow">My Interest Page</p>
+        <h1>Deltarune</h1>
+        <p>
+            Deltarune is a role-playing game by the infamous Toby Fox. It follows Kris, Susie, Ralsei, and the friends they meet on the way as they explore mysterious Dark Worlds, meet unusual characters, and try to bring balance between light and dark.
+        </p>
+    </section>
+
+    <section class="content-card">
+        <h2>What is Deltarune?</h2>
+        <p>
+            Deltarune combines exploration, story, humor, and turn-based battles. Players can choose how Kris and their friends respond to situations and battles they come up against. The game has colorful characters and a mysterious story that unfolds as the adventure continues with plenty of chapters packed full of content.
+        </p>
+    </section>
+
+    <section class="content-card ralsei-section">
+        <div>
+            <p class="eyebrow">My favorite character</p>
+            <h2>Ralsei</h2>
+            <p>
+                Ralsei is a kind and helpful prince from the Dark World. He often supports Kris and Susie during their journey, as well as guides them to choosing the kinder choices. I like him because he is friendly, patient, and wants everyone to work together. But there is more to him as he also struggles with what his purpose is.
+            </p>
+        </div>
+
+        <img class="ralsei-image" src="./images/ralsei_gif.gif" alt="Ralsei from Deltarune">
+    </section>
+
+    <section class="content-card">
+        <h2>Why I like the game</h2>
+        <ul>
+            <li>The characters have either humorous or serious personalities.</li>
+            <li>The story has funny and mysterious moments making it interesting throughout the time that it's being played.</li>
+            <li>The music helps make each area feel memorable. The composer is by Toby Fox, and he is a master at making music that sticks to your head.</li>
+            <li>The battles let players choose how to act, creating every play through unique for the person who's playing.</li>
+        </ul>
+    </section>
+
+    <section class="content-card references">
+        <h2>References</h2>
+        <p>
+            Add the sources you used for information and images here. Format
+            each entry in APA 7 style, and link to the original source page.
+        </p>
+        <ul>
+            <li>
+                Fox, T. (n.d.). <em>DELTARUNE</em>. DELTARUNE.
+                <a href="https://deltarune.com/">
+                https://deltarune.com/
+                </a>
+            </li>
+
+            <li>
+                Fox, T. (2026, June 24). <em>FAQ</em>. DELTARUNE.
+                <a href="https://deltarune.com/help/">
+                https://deltarune.com/help/
+                </a>
+            </li>
+        </ul>
+    </section>
+    </main>
+
+    <footer>
+        <a class="brand" href="index.html">My Personal Website</a>
+        <button id="back-to-top" class="back-to-top" type="button" hidden>
+            ↑ Top
+        </button>
+    </footer>
 </body>
+<script src="./java/html.js" defer></script>
 </html>

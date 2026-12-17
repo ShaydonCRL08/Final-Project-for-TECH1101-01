@@ -1,0 +1,214 @@
+/* Main colors and page setup */
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.6;
+  color: #f5fff9;
+  background-color: #0e1915;
+  background-image:
+    linear-gradient(rgba(7, 24, 17, 0.84), rgba(7, 24, 17, 0.88)),
+    url("../images/made-a-chapter-4-themed-desktop-wallpaper-2-variants-v0-v37cc2hlr7bg1.png");
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+/* Top navigation */
+a {
+  color: #f2b5c8;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #f8d6e0;
+  text-decoration: underline;
+}
+
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 12px 5%;
+  background-color: #10251c;
+  border-bottom: 2px solid #e7a8be;
+}
+
+.brand {
+  color: #c8f0d8;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.nav-link {
+  padding: 7px 10px;
+  color: #f5fff9;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  background: #294c3a;
+  color: #f2b5c8;
+}
+
+.menu-toggle {
+  display: none;
+}
+
+/* Main content area */
+main {
+  width: min(1000px, 90%);
+  margin: 0 auto;
+  padding: 30px 0;
+}
+
+/* Page title */
+.page-heading {
+  padding: 35px 20px;
+  text-align: center;
+}
+
+.page-heading h1 {
+  margin: 5px 0 12px;
+  color: #f2b5c8;
+  font-size: 42px;
+}
+
+.page-heading > p:last-child {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.eyebrow {
+  color: #c8f0d8;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* Content rectangles */
+.content-card {
+  margin: 18px 0;
+  padding: 22px;
+  background-color: rgba(18, 48, 35, 0.96);
+  border: 2px solid #729c80;
+}
+
+.content-card h2 {
+  margin-top: 0;
+  color: #c8f0d8;
+}
+
+.content-card li {
+  margin-bottom: 8px;
+}
+
+/* Ralsei information and image */
+.ralsei-section {
+  display: grid;
+  grid-template-columns: 1fr 220px;
+  align-items: center;
+  gap: 24px;
+}
+
+.ralsei-image {
+  display: block;
+  width: 100%;
+  max-width: 220px;
+  margin: 0 auto;
+  border: 2px solid #f2b5c8;
+}
+
+/* APA references */
+.references ul {
+  padding-left: 22px;
+}
+
+.references li {
+  margin-bottom: 14px;
+  overflow-wrap: anywhere;
+}
+
+.references a {
+  color: #ffd4e8;
+}
+
+.references a:hover {
+  color: #ffffff;
+}
+
+/* Bottom footer */
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 5%;
+  background-color: #10251c;
+  border-top: 2px solid #729c80;
+}
+
+/* Back to Top button */
+.back-to-top {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+}
+
+.back-to-top[hidden] {
+  display: none;
+}
+
+button {
+  color: #10251c;
+  background-color: #c8f0d8;
+  border: 2px solid #f2b5c8;
+  cursor: pointer;
+  align-items: center;
+}
+
+button:hover {
+  background-color: #f2b5c8;
+}
+
+/* Fit the page to smaller screens */
+@media (max-width: 650px) {
+   .menu-toggle {
+    display: block;
+    color: #f2b5c8;
+    background: #173326;
+    border: 1px solid #c8f0d8;
+    padding: 7px 10px;
+  }
+
+  .site-header {
+    flex-direction: column;
+  }
+
+  .nav.open {
+    display: flex;
+  }
+
+  .nav {
+    justify-content: center;
+  }
+
+  .ralsei-section {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .page-heading h1 {
+    font-size: 34px;
+  }
+
+  footer {
+    flex-direction: column;
+  }
+}

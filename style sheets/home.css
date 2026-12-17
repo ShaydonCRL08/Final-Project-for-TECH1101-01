@@ -26,12 +26,13 @@ a:hover {
 
 /* Header and navigation links */
 .site-header {
-  padding: 12px 5%;
-  background: #10251c;
-  border-bottom: 2px solid #e7a8be;
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 20px;
+  padding: 12px 5%;
+  background-color: #10251c;
+  border-bottom: 2px solid #e7a8be;
 }
 
 .brand {
@@ -197,6 +198,62 @@ footer {
   display: flex;
   justify-content: space-between;
 }
+
+button {
+  color: #10251c;
+  background-color: #c8f0d8;
+  border: 2px solid #f2b5c8;
+  cursor: pointer;
+  align-items: center;
+}
+
+button:hover {
+  background-color: #f2b5c8;
+}
+
+/* Theme switch */
+body.light-theme {
+  color: #6e6cff;
+  background-color: #4629f0;
+  background-image:
+    linear-gradient(rgba(7, 24, 17, 0.84), rgba(7, 24, 17, 0.88)),
+    url("../images/made-a-chapter-4-themed-desktop-wallpaper-2-variants-v0-v37cc2hlr7bg1.png");;
+}
+
+body.light-theme .site-header,
+body.light-theme footer {
+  background-color: #5d52f3;
+}
+
+body.light-theme .page-card,
+body.light-theme .cheat-card,
+body.light-theme .story-card,
+body.light-theme .ralsei-card,
+body.light-theme .sources {
+  color: #08052e;
+  background-color: #4629f0;
+}
+
+/* Back to Top button */
+.back-to-top {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+}
+
+.back-to-top[hidden] {
+  display: none;
+}
+
+.site-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  margin: 20px auto;
+}
+
 /* APA image references */
 .image-credits {
   max-width: 900px;

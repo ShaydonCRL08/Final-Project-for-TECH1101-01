@@ -9,9 +9,8 @@
 <body>
     <header class="site-header">
         <a class="brand" href="./index.html">My Personal Website</a>
-        <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav">-</button>
-        <nav>
-            <a class="nav-link active" href="./index.html">Home</a>
+        <nav class="nav" id="main-nav">
+            <a class="nav-link" href="./index.html">Home</a>
             <a class="nav-link" href="./htmlpage.html">HTML</a>
             <a class="nav-link" href="./csspage.html">CSS</a>
             <a class="nav-link" href="./jspage.html">JS</a>
@@ -233,6 +232,10 @@ alert("Hello!");
 </main>
     <footer>
         <a class="brand" href="./index.html">My Personal Website</a>
+        <button id="back-to-top" class="back-to-top" type="button" hidden>
+            ↑ Top
+        </button>
     </footer> 
 </body>
+<script src="./java/html.js" defer></script>
 </html>
